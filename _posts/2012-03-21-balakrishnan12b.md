@@ -32,6 +32,7 @@ lastpage: 81
 page: 73-81
 order: 73
 cycles: false
+bibtex_author: Balakrishnan, Guha and Syed, Zeeshan
 author:
 - given: Guha
   family: Balakrishnan

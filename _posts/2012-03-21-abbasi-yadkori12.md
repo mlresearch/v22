@@ -30,6 +30,7 @@ lastpage: 9
 page: 1-9
 order: 1
 cycles: false
+bibtex_author: Abbasi-Yadkori, Yasin and Pal, David and Szepesvari, Csaba
 author:
 - given: Yasin
   family: Abbasi-Yadkori

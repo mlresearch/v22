@@ -17,6 +17,7 @@ lastpage: 1098
 page: 1090-1098
 order: 1090
 cycles: false
+bibtex_author: Sriperumbudur, Bharath and Steinwart, Ingo
 author:
 - given: Bharath
   family: Sriperumbudur

@@ -25,6 +25,7 @@ lastpage: 1027
 page: 1019-1027
 order: 1019
 cycles: false
+bibtex_author: Shalev-Shwartz, Shai and Shamir, Ohad and Tromer, Eran
 author:
 - given: Shai
   family: Shalev-Shwartz

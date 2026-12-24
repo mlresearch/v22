@@ -28,6 +28,7 @@ lastpage: 235
 page: 227-235
 order: 227
 cycles: false
+bibtex_author: Choromanska, Anna and Monteleoni, Claire
 author:
 - given: Anna
   family: Choromanska

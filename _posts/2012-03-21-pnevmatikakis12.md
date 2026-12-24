@@ -28,6 +28,7 @@ lastpage: 904
 page: 895-904
 order: 895
 cycles: false
+bibtex_author: Pnevmatikakis, Eftychios and Paninski, Liam
 author:
 - given: Eftychios
   family: Pnevmatikakis

@@ -25,6 +25,7 @@ lastpage: 968
 page: 960-968
 order: 960
 cycles: false
+bibtex_author: Salakhutdinov, Ruslan and Kakade, Sham and Foster, Dean
 author:
 - given: Ruslan
   family: Salakhutdinov

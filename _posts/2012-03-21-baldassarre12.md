@@ -26,6 +26,7 @@ lastpage: 90
 page: 82-90
 order: 82
 cycles: false
+bibtex_author: Baldassarre, Luca and Morales, Jean and Argyriou, Andreas and Pontil, Massimiliano
 author:
 - given: Luca
   family: Baldassarre
