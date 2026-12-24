@@ -20,6 +20,7 @@ abstract: Patient-specific algorithms to detect adverse clinical events during l
   can achieve similar performance to a patient-specific detector while requiring two
   orders of magnitude fewer labeled examples for training.
 pdf: http://proceedings.mlr.press/v22/balakrishnan12b/balakrishnan12b.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: balakrishnan12b

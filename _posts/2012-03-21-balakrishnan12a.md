@@ -13,6 +13,7 @@ abstract: Often, high dimensional data lie close to a low-dimensional submanifol
   lower bounds using Le Cam’s lemma.
 pdf: http://proceedings.mlr.press/v22/balakrishnan12a/balakrishnan12a.pdf
 supplementary: http://proceedings.mlr.press/v22/balakrishnan12a/balakrishnan12aSupple.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: balakrishnan12a

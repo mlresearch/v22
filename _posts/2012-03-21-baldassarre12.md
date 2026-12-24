@@ -15,6 +15,7 @@ abstract: We study a generalized framework for structured sparsity. It extends t
   efficiency of the optimization algorithm and its scalability with the size of the
   problem.
 pdf: http://proceedings.mlr.press/v22/baldassarre12/baldassarre12.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: baldassarre12

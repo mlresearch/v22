@@ -6,6 +6,7 @@ abstract: We propose a simple and efficient modification of the popular DBSCAN c
   learning rates for this modification.
 pdf: http://proceedings.mlr.press/v22/sriperumbudur12/sriperumbudur12.pdf
 supplementary: http://proceedings.mlr.press/v22/sriperumbudur12/sriperumbudur12Supple.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: sriperumbudur12

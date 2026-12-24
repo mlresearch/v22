@@ -14,6 +14,7 @@ abstract: We study the prevalent problem when a test distribution differs from t
   based greedy feature selection is more robust at avoiding overfitting than the classical
   greedy procedure.
 pdf: http://proceedings.mlr.press/v22/salakhutdinov12/salakhutdinov12.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: salakhutdinov12

@@ -16,6 +16,7 @@ abstract: We present an algorithm for fast posterior inference in penalized high
   modification of our algorithm. We discuss applications in text modeling and neuroscience.
 pdf: http://proceedings.mlr.press/v22/pnevmatikakis12/pnevmatikakis12.pdf
 supplementary: http://proceedings.mlr.press/v22/pnevmatikakis12/pnevmatikakis12Supple.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: pnevmatikakis12

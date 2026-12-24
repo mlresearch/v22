@@ -18,6 +18,7 @@ abstract: We introduce a novel technique, which we call  online-to-confidence-se
   of the chosen action.
 pdf: http://proceedings.mlr.press/v22/abbasi-yadkori12/abbasi-yadkori12.pdf
 supplementary: http://proceedings.mlr.press/v22/abbasi-yadkori12/abbasi-yadkori12Supple.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: abbasi-yadkori12

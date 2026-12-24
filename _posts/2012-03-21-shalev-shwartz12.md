@@ -14,6 +14,7 @@ abstract: In many recent applications, data is plentiful. By now, we have a rath
   we conjecture that there is a tradeoff between computational and sample complexity.
 pdf: http://proceedings.mlr.press/v22/shalev-shwartz12/shalev-shwartz12.pdf
 supplementary: http://proceedings.mlr.press/v22/shalev-shwartz12/shalev-shwartz12Supple.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: shalev-shwartz12

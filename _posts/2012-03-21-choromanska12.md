@@ -17,6 +17,7 @@ abstract: Approximating the k-means clustering objective with an online learning
   in its expert set.
 pdf: http://proceedings.mlr.press/v22/choromanska12/choromanska12.pdf
 supplementary: http://proceedings.mlr.press/v22/choromanska12/choromanska12Supple.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: choromanska12
